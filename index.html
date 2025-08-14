@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<!-- This viewport meta tag is essential for responsive design. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Independence Day — Flag Hoist, Salute & Petal Rain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="scene"></canvas>
+    <div class="title">Jai Hind <span class="subtitle">Vande Mataram • Happy Independence Day</span></div>
+  </div>
+
+  <div class="ui">
+    <button id="rehoist" style="display: none;">Re-hoist</button>
+    <button id="burst" style="display: none;">Petal Burst</button>
+    <button id="clear" style="display: none;">Clear Petals</button>
+  </div>
+  
+  <div class="badge">Created by [Malay Mondal]</div>
+
+  <button id="startCeremony">Start Ceremony</button>
+
+  <!-- Audio elements for the ceremony -->
+  <audio id="entrySong" src="./Sare_Jahan_Se_Achha___Indian_Army_Band_Plays(128k).mp3" preload="auto"></audio>
+  <audio id="anthem" src="./Jana_Gana_Mana_Best_Patriotic_Song(128k).mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
